@@ -1,7 +1,12 @@
-function suma(a, b) {
+export function sumar(a, b) {
   return a + b;
 }
 
-console.log("App lista");
+export function agregarItem(texto) {
+  const lista = document.getElementById("lista");
+  const li = document.createElement("li");
+  li.textContent = texto;
+  lista.appendChild(li);
+}
 
-module.exports = { suma };
+console.log("App lista");
